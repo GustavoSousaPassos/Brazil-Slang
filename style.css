@@ -8,7 +8,7 @@
 header
 {
     box-sizing: border-box;
-    max-height: 50px;
+    height: 80px;
     width: 100%;
     background-color: blue;
     justify-content: center;
@@ -68,7 +68,9 @@ main
     margin: 0 auto;
     margin-top: 50px;
     text-align: center;
-    border: 1px solid black;
+    border: 0.3px groove black;
     max-width: 800px;
     padding: 10px;
+    border-radius: 15px;
+    box-shadow: 1px 3px 15px rgb(73, 72, 72);
 }

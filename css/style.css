@@ -6,12 +6,16 @@
     line-height: 20px;
 }
 
+:root
+{
+    --corbarra: rgb(234, 230, 230);
+}
 header
 {
     box-sizing: border-box;
     height: 80px;
     width: 100%;
-    background-color: rgb(64, 64, 65);
+    background-color: rgb(54, 54, 55);
     justify-content: center;
     border: 1px solid black;
     padding: 10px;
@@ -43,11 +47,60 @@ nav
 {
     border-radius: 10px;
     border: 3px;
-    background-color: rgb(234, 230, 230);
+    background-color: var(--corbarra);
     height: 35px;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.search-area
+{
+    display: flex;
+    background-color: var(--corbarra);
+    align-items: center;
+    border-radius: 10px;
+    padding: 4px 8px 4px 4px;
     width: 40%;
-    margin-left: 10%;
-    
+    margin-left: 10.2%;
+    gap: 20px;
+}
+
+.list-results
+{
+    max-height: 200px;
+    width: 40.3%;
+    top: 70%;
+    left: 22%;
+    border-top: none;
+    border-radius: 0px 0px 4px 4px;
+    overflow-y: auto;
+    margin: 0;
+    padding: 0;
+    z-index: 1000;
+    background-color: var(--corbarra);
+    position: absolute;
+    display: none;
+}
+
+.list-results li
+{
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+}
+
+.list-results li:hover
+{
+    background-color: #f0f0f0;
+}
+
+.list-results a
+{
+    text-decoration: none;
+    color: #333;
+    display: block;
 }
 
 .list-items

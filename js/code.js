@@ -1,11 +1,39 @@
-const searchBar = document.querySelector('.nav-bar');
+document.addEventListener("DOMContentLoaded", () => {
+    const inputContent = document.querySelector(".nav-bar");
+    const results = document.getElementById("results");
 
-searchBar.addEventListener('input', (event) => {
-    const valInput = event.target.value;
-    console.log(formatText(valInput));
-});
+    let listData = [];
 
-function formatText(value)
-{
-    return value.toLowerCase().trim();
-}
+    fetch("../js/search-index.json")
+    .then(response => response.json())
+    .then(data => {
+        listData = data;
+    }).catch(error => console.log("Error: ", error));
+    
+    inputContent.addEventListener("input", function(){
+        const query = this.value.toLowerCase().trim();
+
+        results.innerHTML = "";
+
+        if(query.length === 0)
+        {
+            results.style.display = "none";
+            return;
+        }
+
+        const filteredResults = listData.filter(item => 
+            item.word.toLowerCase().includes(query)
+        );
+
+        if(filteredResults.length > 0)
+        {
+            results.style.display = "block";
+
+            filteredResults.forEach(item => {
+                const li = document.createElement("li");
+
+                li.innerHTML = ``;
+            })
+        }
+    })
+})

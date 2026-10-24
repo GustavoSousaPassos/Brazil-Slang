@@ -32,7 +32,8 @@ document.addEventListener("DOMContentLoaded", () => {
             filteredResults.forEach(item => {
                 const li = document.createElement("li");
 
-                li.innerHTML = ``;
+                li.innerHTML = `<a href="${item.url}"><strong>${item.word}</strong></a>`;
+                results.appendChild(li);
             })
         }
     })

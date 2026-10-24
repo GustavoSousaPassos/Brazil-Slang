@@ -10,6 +10,7 @@
 {
     --corbarra: rgb(234, 230, 230);
 }
+
 header
 {
     box-sizing: border-box;
@@ -96,7 +97,7 @@ nav
     background-color: #f0f0f0;
 }
 
-.list-results a
+.list-results li a
 {
     text-decoration: none;
     color: #333;

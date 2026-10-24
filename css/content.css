@@ -1,8 +1,24 @@
 .states
 {
     text-align: left;
-    margin-top: 14px;
+    margin-top: 20px;
     margin-left: 30px;
-
 }
 
+.states h2
+{
+    font-size: 30px;
+}
+
+.term-list
+{
+
+    margin-left: 10px;
+}
+
+.word-term
+{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-top: 10px;
+}

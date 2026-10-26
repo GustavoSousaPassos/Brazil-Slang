@@ -1,3 +1,33 @@
+.indice
+{
+    width: 300px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-top: 50px;
+    padding: 10px;
+    padding-left: 30px;
+    margin-left: 20px;
+}
+
+.indice h3
+{
+    text-align: center;
+    margin-right: 20px;
+}
+
+.list-indice
+{
+    list-style: none;
+    text-align: justify;
+    margin: 0 auto;
+
+}
+
+.indice-item a
+{
+    color: rgb(25, 36, 187);
+}
+
 .states
 {
     text-align: left;
@@ -8,17 +38,23 @@
 .states h2
 {
     font-size: 30px;
+    margin-top: 50px;
 }
 
 .term-list
 {
-
-    margin-left: 10px;
+    margin-bottom: 10px;
 }
 
 .word-term
 {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 20px;
+    margin-top: 15px;
+
+}
+
+.desc-term
+{
     margin-top: 10px;
 }

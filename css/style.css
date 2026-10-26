@@ -129,6 +129,7 @@ main
 {
     margin: 0 auto;
     margin-top: 50px;
+    margin-bottom: 20px;
     text-align: center;
     border: 0.3px groove black;
     max-width: 800px;

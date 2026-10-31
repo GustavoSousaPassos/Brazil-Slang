@@ -34,37 +34,45 @@
 
     {
         "word": "Cao",
-        "description": "A lie.",
         "url": "southeast.html#cao"
     },
 
     {
         "word": "Chave",
-        "description": "beautiful; pretty; handsome; term used to express appreciation with the beauty of someone.",
         "url": "southeast.html#chave"
     },
 
     {
         "word": "Meno",
-        "description": "guy. Term used to refer a boy or a young man.",
         "url": "southeast.html#meno"
     },
 
     {
         "word": "Mermao",
-        "description": "Dude, partner; used to refer a friend.",
         "url": "southeast.html#mermao"
     },
 
     {
         "word": "Mermao",
-        "description": "Dude, partner; used to refer a friend.",
         "url": "southeast.html#mermao"
     },
 
     {
         "word": "Cadim",
         "url": "southeast.html#cadim"
+    },
+
+    {
+        "word": "Picar a mula",
+        "url": "southeast.html#picamula"
+    },
+    {
+        "word": "Trem",
+        "url": "southeast.html#trem"
+    },
+    {
+        "word": "Uai",
+        "url": "southeast.html#uai"
     }
     
 ]

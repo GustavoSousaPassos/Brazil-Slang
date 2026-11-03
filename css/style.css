@@ -4,6 +4,8 @@
     margin: 0;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     line-height: 20px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 :root
@@ -26,6 +28,7 @@ header
     position: sticky;
     z-index: 1000;
     top: 0;
+    flex-wrap: wrap;
 }
 
 .titulo
@@ -115,7 +118,6 @@ nav
 
 a:link, a:visited
 {
-    color:white;
     text-decoration: none;
 }
 
@@ -137,6 +139,7 @@ main
     padding-top: 30px;
     border-radius: 15px;
     box-shadow: 1px 3px 15px rgb(73, 72, 72);
+    flex-wrap: wrap;
 }
 
 .regions-bar
@@ -158,7 +161,7 @@ main
     height: 150px;
 }
 
-#content-list
+.content-list
 {
     list-style: none;
     margin-top: 20px;
@@ -166,12 +169,12 @@ main
     
 }
 
-#content-link
+.content-link
 {
     color: black;
 }
 
-#content-link:hover
+.content-link:hover
 {
     color: rgb(68, 68, 179);
 }

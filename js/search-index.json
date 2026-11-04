@@ -75,6 +75,10 @@
         "url": "southeast.html#uai"
     },
     {
+        "word": "Bão",
+        "url": "southeast.html#bao"
+    },
+    {
         "word": "Capixaba",
         "url": "southeast.html#capixaba"
     },
@@ -122,5 +126,30 @@
     {
         "word": "Se pique",
         "url": "northeast.html#sepique"
+    },
+    {
+        "word": "Abestado",
+        "url": "northeast.html#abestado"
+    },
+    {
+        "word": "Arretado",
+        "url": "northeast.html#arretado"
+    },
+    {
+        "word": "Avexado",
+        "url": "northeast.html#avexado"
+    },
+    {
+        "word": "Bregueço",
+        "url": "northeast.html#bregueco"
+    },
+
+    {
+        "word": "Cabra",
+        "url": "northeast.html#cabra"
+    },
+    {
+        "word": "Cabra da peste",
+        "url": "northeast.html#cabradapeste"
     }
 ]

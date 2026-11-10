@@ -23,7 +23,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const filteredResults = listData.filter(item => 
             item.word.toLowerCase().includes(query)
-        );
+        )
+
+        filteredResults.sort((a, b) =>{
+            const wordA = a.word.toLowerCase();
+            const wordB = b.word.toLowerCase();
+
+            const startsA = wordA.startsWith(query);
+            const startsB = wordB.startsWith(query);
+
+            if(startsA && !startsB) return -1;
+            if(!startsA && startsB) return 1;
+
+            return wordA.localeCompare(wordB);
+        })
 
         if(filteredResults.length > 0)
         {

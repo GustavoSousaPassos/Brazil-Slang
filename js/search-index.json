@@ -1,33 +1,27 @@
 [
     {
         "word": "falou",
-        "description": "bye",
         "url": "southeast.html#falou"
     },
     {
         "word": "Bonde",
-        "description": "A group of friends.",
         "url": "southeast.html#bonde"
     },
     {
         "word": "Cara",
-        "description": "bro, dude, man; term used to refer to a male friend.",
         "url": "southeast.html#cara"
     },
     {
         "word": "Dar um rolé",
-        "description": "Hang out to some place, with or without someone.",
         "url": "southeast.html#darumrole"
     },
     {
         "word": "Mina",
-        "description": "A girl, woman; term used to refer to a young woman or a girlfriend.",
         "url": "southeast.html#mina"
     },
 
     {
         "word": "Coe",
-        "description": "What's up; how's going?",
         "url": "southeast.html#coe"
     },
 
@@ -158,46 +152,92 @@
     },
 
     {
-            "word": "Rebolar",
-            "url": "northeast.html#rebolar"
+        "word": "Rebolar",
+        "url": "northeast.html#rebolar"
     },
 
     {
-            "word": "Avoar",
-            "url": "northeast.html#avoar"
+        "word": "Avoar",
+        "url": "northeast.html#avoar"
     },
 
     {
-            "word": "Nestante",
-            "url": "northeast.html#nestante"
+        "word": "Nestante",
+        "url": "northeast.html#nestante"
     },
 
     {
-            "word": "Isturdia",
-            "url": "northeast.html#isturdia"
+        "word": "Isturdia",
+        "url": "northeast.html#isturdia"
     },
+
     {
-            "word": "Tem nem perigo",
-            "url": "northeast.html#temnemperigo"
-        },
+        "word": "Tem nem perigo",
+        "url": "northeast.html#temnemperigo"
+    },
+
     {
-            "word": "Nem te conto",
-            "url": "northeast.html#nemteconto"
-        },
+        "word": "Nem te conto",
+        "url": "northeast.html#nemteconto"
+    },
+
     {
-            "word": "Pense num",
-            "url": "northeast.html#pensenum"
-        },
+        "word": "Pense num",
+        "url": "northeast.html#pensenum"
+    },
+
     {
-            "word": "Danado de bom",
-            "url": "northeast.html#danadodebom"
-        },
+        "word": "Danado de bom",
+        "url": "northeast.html#danadodebom"
+    },
+
     {
-            "word": "Ficar bestando",
-            "url": "northeast.html#ficarbestando"
-        },
+        "word": "Ficar bestando",
+        "url": "northeast.html#ficarbestando"
+    },
+
     {
-            "word": "Caçar conversa",
-            "url": "northeast.html#cacarconversa"
+        "word": "Caçar conversa",
+        "url": "northeast.html#cacarconversa"
+    },
+
+    {
+        "word": "Atufaiar",
+        "url": "northeast.html#atufaiar"
+    },
+
+    {
+        "word": "Brefaia",
+        "url": "northeast.html#brefaia"
+    },
+
+    {
+        "word": "Cabrunco",
+        "url": "northeast.html#cabrunco"
+    },
+
+    {
+        "word": "Concho",
+        "url": "northeast.html#concho"
+    },
+
+    {
+        "word": "Estopô",
+        "url": "northeast.html#estopo"
+    },
+
+    {
+        "word": "Fi do teto",
+        "url": "northeast.html#fidoteto"
+    },
+
+    {
+        "word": "Pão jacó",
+        "url": "northeast.html#paojaco"
+    },
+
+    {
+        "word": "Tototó",
+        "url": "northeast.html#tototo"
     }
 ]

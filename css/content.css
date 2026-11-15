@@ -51,7 +51,13 @@
     font-family: Arial, Helvetica, sans-serif;
     font-size: 20px;
     margin-top: 15px;
+    scroll-margin-top: 100px;
+}
 
+:target
+{   
+    color: #4444b3;
+    outline-offset: 100px;
 }
 
 .desc-term

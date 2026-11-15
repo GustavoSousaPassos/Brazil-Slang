@@ -49,5 +49,17 @@ document.addEventListener("DOMContentLoaded", () => {
                 results.appendChild(li);
             })
         }
+
+        results.addEventListener("click", () => {
+            results.style.display = "none";
+        })
+        /*
+        inputContent.addEventListener("keydown", (event) => {
+            const itemLi = document.querySelector("#results li");
+            const nameKey = event.key;
+
+            if(nameKey === "ArrowDown" && itemLi)
+                inputContent.value = itemLi.innerText;
+        })*/
     })
 })

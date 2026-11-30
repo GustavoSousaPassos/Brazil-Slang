@@ -112,18 +112,15 @@
     },
 
     {
-        "word": "Se ligue",
-        "url": "northeast.html#seligue"
-    },
-
-    {
         "word": "Se pique",
         "url": "northeast.html#sepique"
     },
+
     {
         "word": "Abestado",
         "url": "northeast.html#abestado"
     },
+
     {
         "word": "Arretado",
         "url": "northeast.html#arretado"
@@ -529,5 +526,75 @@
     {
         "word": "Zica",
         "url": "south.html#zica"
+    },
+
+    {
+        "word": "Ade",
+        "url": "south.html#ade"
+    },
+
+    {
+        "word": "Berá",
+        "url": "south.html#bera"
+    },
+
+    {
+        "word": "Chachicho",
+        "url": "south.html#chachicho"
+    },
+
+    {
+        "word": "Cozido",
+        "url": "south.html#cozido"
+    },
+
+    {
+        "word": "Dolangue",
+        "url": "south.html#dolangue"
+    },
+
+    {
+        "word": "Guria",
+        "url": "south.html#guria"
+    },
+
+    {
+        "word": "Gengibirra",
+        "url": "south.html#gengibirra"
+    },
+
+    {
+        "word": "Japona",
+        "url": "south.html#japona"
+    },
+
+    {
+        "word": "Mimosa",
+        "url": "south.html#mimosa"
+    },
+
+    {
+        "word": "Penal",
+        "url": "south.html#penal"
+    },
+
+    {
+        "word": "Piá",
+        "url": "south.html#pia"
+    },
+
+    {
+        "word": "Pousar",
+        "url": "south.html#pousar"
+    },
+
+    {
+        "word": "Piá de condomínio",
+        "url": "south.html#piadecondominio"
+    },
+
+    {
+        "word": "Vina",
+        "url": "south.html#vina"
     }
 ]

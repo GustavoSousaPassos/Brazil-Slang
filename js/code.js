@@ -1,10 +1,14 @@
+const SCRIPT_URL = document.currentScript.src;
+const JSON_URL = new URL("search-index.json", SCRIPT_URL); // js/search-index.json
+const HTML_BASE = new URL("../html/", SCRIPT_URL);
+
 document.addEventListener("DOMContentLoaded", () => {
     const inputContent = document.querySelector(".nav-bar");
     const results = document.getElementById("results");
 
     let listData = [];
 
-    fetch("../js/search-index.json")
+    fetch(JSON_URL)
     .then(response => response.json())
     .then(data => {
         listData = data;
@@ -44,8 +48,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
             filteredResults.forEach(item => {
                 const li = document.createElement("li");
-
-                li.innerHTML = `<a href="${item.url}"><strong>${item.word}</strong></a>`;
+                const link = new URL(item.url, HTML_BASE).href;
+                li.innerHTML = `<a href="${link}"><strong>${item.word}</strong></a>`;
                 results.appendChild(li);
             })
         }
